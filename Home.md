@@ -3,8 +3,8 @@ This Python script obtains and export to CSV a dataframe formed by the current p
 
 ## File structure
 - src: cointains de executable python script (view [README](https://github.com/scanet9/CoinMarketCapScraper/blob/master/README.md))
--csv: output of the last execution of the script
--pdf: complete documentation
+- csv: output of the last execution of the script
+- pdf: complete documentation
 
 
 ## Author
